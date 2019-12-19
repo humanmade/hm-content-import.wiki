@@ -1,4 +1,4 @@
-Please find below an example importer scaffold.
+Please find below an example importer scaffold (untested).
 
 ```php
 <?php
@@ -19,8 +19,6 @@ Please find below an example importer scaffold.
 namespace MY\Importer;
 
 use HMCI\Master;
-use WP_CLI;
-use WP_Query;
 
 /**
  * Handles importing content.
